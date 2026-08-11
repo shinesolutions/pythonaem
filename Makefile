@@ -10,6 +10,8 @@ deps:
 lint:
 	pylint pythonaem/*.py pythonaem/*/*.py
 	pycodestyle --max-line-length=120 pythonaem/
+	actionlint -shellcheck= .github/workflows/*.yaml
+	mdl README.md
 
 test-unit:
 	python3 -m unittest discover -s tests/unit/
