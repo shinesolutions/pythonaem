@@ -1,2 +1,3 @@
+actionlint-py==1.7.12.24
 pyyaml==5.4.1
 swaggeraem==1.2.0
