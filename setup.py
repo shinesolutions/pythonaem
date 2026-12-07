@@ -32,6 +32,6 @@ setuptools.setup(
     python_requires=">=3.6",
     install_requires=[
         "pyyaml==5.4.1",
-        "swaggeraem==1.2.0"
+        "swaggeraem==4.1.0"
     ],
 )
